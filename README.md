@@ -41,6 +41,8 @@ Note: in this experimental setup, the $x_{1}$ axis corresponds to horizontal and
 
 `print(pred_labels)`
 
+Hint: Depending on the version of scikit-learn that you are using, you may have to use LabelEncoder when creating your labels for the linear decision boundary class.
+
   - g. Use the scikit-learn sklearn.metrics.accuracy_score() function to calculate and print the accuracy of the predictions using each decision boundary using the true and predicted labels.
 
 ### __2.__ Predictive Power of Features
